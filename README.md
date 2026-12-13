@@ -1,3 +1,2 @@
 ## MonkeyGotHisReasons
 I'll get to this later...
-<img src="https://ghstats.dev/api/card?username=MonkeyGotHisReasons&theme=catppuccin&border_radius=0&size=compact" alt="GitHub Stats Card" />
